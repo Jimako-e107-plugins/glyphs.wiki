@@ -1,4 +1,4 @@
-# Glyphs plugin
+# Glyphs plugin ‐ e107 helper plugin for easier manipulation with icon packs
 
 Just install and activate needed icons packs
 
