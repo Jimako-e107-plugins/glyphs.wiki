@@ -1,4 +1,4 @@
-# Glyphs plugin ‐ e107 helper plugin for easier manipulation with icon packs
+# How to use it
 
 Just install and activate needed icons packs
 
@@ -18,7 +18,7 @@ in user area (frontend) in e_header.php
 
 ## Simplicity 
 
-If you need different icons, it is easy to create your own plugin with your own icons.
+If you need different icons, it is easy to create your own plugin with your own icons. Or you can add them to this plugin.  For now, I just checked all theme.xml files for using glyphicons tags.
 
 ## How it works?
 
